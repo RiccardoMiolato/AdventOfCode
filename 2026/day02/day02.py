@@ -1,6 +1,3 @@
-from sympy import sequence
-
-
 file = open("input.txt")
 
 COLOR_POSITIONS = {
